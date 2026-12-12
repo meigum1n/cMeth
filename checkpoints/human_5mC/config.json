@@ -1,0 +1,20 @@
+{
+  "dataset": "human_5mC",
+  "checkpoint": "best_model.pth",
+  "reference_pool": "reference_pool.tsv",
+  "checkpoint_sha256": "5784ae760f612be227681bcad3249f0076f307dddfbe4e7e244eb19a56f34ee8",
+  "reference_pool_sha256": "ab176346fcf089633027d04277c5af339b2bfba30d5b2b33a8b8e925d3388b48",
+  "train_sha256": "54870ac20d1c0f7025ddc21a6b04e95eec17bf78861394ec0ece7e213064abd9",
+  "test_sha256": "5b2aab889c6eb1d60d95e572b9f9c9c58b90af15ac8a04adeb2af4bb5585e387",
+  "inference_batch_size": 128,
+  "reference_chunk": 1,
+  "threshold": 0.5,
+  "seed": 42,
+  "epochs": 200,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "training_protocol": "single_reference_mcc_separate_rng",
+  "probability_decimals": null,
+  "best_epoch": 35
+}

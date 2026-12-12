@@ -1,0 +1,20 @@
+{
+  "dataset": "6mA_Tolypocladium",
+  "checkpoint": "best_model.pth",
+  "reference_pool": "reference_pool.tsv",
+  "checkpoint_sha256": "ade52fa5ab4775bcc11f034fc7d6e467d9876a5459076a88637f4cdd15fcc302",
+  "reference_pool_sha256": "2c505be232322fa782322be833f8d415a4306cefd22ccc1fb3aafccc7c0b1397",
+  "train_sha256": "2d1faee4188df013900e6adfc12b05f7de314e33994793659833ffa1091b1a4a",
+  "test_sha256": "7866108c91d68fef13cd13163ad9123a48358250114194d7cf0686179c33b875",
+  "inference_batch_size": 128,
+  "reference_chunk": 1,
+  "threshold": 0.545,
+  "seed": 42,
+  "epochs": 200,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "training_protocol": "single_reference_mcc",
+  "probability_decimals": null,
+  "best_epoch": 28
+}

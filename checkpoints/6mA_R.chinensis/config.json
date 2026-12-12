@@ -1,0 +1,20 @@
+{
+  "dataset": "6mA_R.chinensis",
+  "checkpoint": "best_model.pth",
+  "reference_pool": "reference_pool.tsv",
+  "checkpoint_sha256": "7a8eb5083e3ac91f19fb7060aab22801bc8fd8f08ca7968795e08726c1f9946d",
+  "reference_pool_sha256": "21d631ff43df0a9c550b8fa41b6d1cd37d9f1bbcf23bff73455ab2972547ec69",
+  "train_sha256": "b7e9d588fe0c5293d999d3e4bfe90d13e8758d1f97445adc8bbc4f167be45735",
+  "test_sha256": "26e8baec1d4a9001846f4ed16e1d51464e634272dc5442d2b1a6bf74e2844d4f",
+  "inference_batch_size": 128,
+  "reference_chunk": 4,
+  "threshold": 0.469593,
+  "seed": 48,
+  "epochs": 200,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "training_protocol": "all_reference_mcc",
+  "probability_decimals": 6,
+  "best_epoch": 23
+}

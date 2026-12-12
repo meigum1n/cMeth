@@ -1,0 +1,20 @@
+{
+  "dataset": "4mC_S.cerevisiae",
+  "checkpoint": "best_model.pth",
+  "reference_pool": "reference_pool.tsv",
+  "checkpoint_sha256": "359c3d3088e780c60b0d644eeca452689fa7901943edadb36bc88eea107642f8",
+  "reference_pool_sha256": "f8e783c7da92ce664c18530ecca44a73622ee322af0424c9921e100d6396e294",
+  "train_sha256": "b2fc5447019ea707f9d57505419a91b90c494fada4a58be66f4ccc890058a20a",
+  "test_sha256": "3d4540551edba1bd6e42d4f3f0afe1c49f5106e4797428866fb333eeeffa1520",
+  "inference_batch_size": 128,
+  "reference_chunk": 1,
+  "threshold": 0.53,
+  "seed": 42,
+  "epochs": 200,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "training_protocol": "single_reference_mcc",
+  "probability_decimals": null,
+  "best_epoch": 32
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "4mC_C.equisetifolia",
+  "checkpoint": "best_model.pth",
+  "reference_pool": "reference_pool.tsv",
+  "checkpoint_sha256": "80564e261d43a11c7483886189d76c4efd72f5c9b26e9bc2c8c4121626b58257",
+  "reference_pool_sha256": "846a11c0dd20e9316c1abc3ef006493291800c8e998736f95978c5507366a575",
+  "train_sha256": "34b37f7fdc740707ad689e429e99f054d4a966feb3fa03e27ac06886f445edfe",
+  "test_sha256": "89b82de63ba584204d62ba9f4bac3ad48b551192cacc0d1612913b657f367c1c",
+  "inference_batch_size": 128,
+  "reference_chunk": 1,
+  "threshold": 0.28500000000000003,
+  "seed": 42,
+  "epochs": 200,
+  "batch_size": 128,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "training_protocol": "single_reference_mcc",
+  "probability_decimals": null,
+  "best_epoch": 109
+}
