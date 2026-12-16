@@ -17,7 +17,6 @@ This repository provides the cMeth implementation, eight benchmark datasets, tra
 | `train.py` | Model training and evaluation script. |
 | `predict.py` | Prediction and evaluation script using trained models. |
 | `requirements.txt` | Required Python packages. |
-| `SHA256SUMS.txt` | Checksums for verifying the integrity of the released files. |
 
 ## Getting Started
 
