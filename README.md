@@ -18,7 +18,6 @@ This repository provides the cMeth implementation, eight benchmark datasets, tra
 | `predict.py` | Prediction and evaluation script using trained models. |
 | `environment.yml` | Conda environment and software dependencies. |
 | `requirements.txt` | Python package dependencies for manual installation. |
-| `SHA256SUMS.txt` | Checksums for verifying the integrity of the released files. |
 
 ## Getting Started
 
