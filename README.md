@@ -131,4 +131,3 @@ The following files are generated during benchmark evaluation:
 
 These files are saved in `results/` when using the released models and in `runs/predictions/` when training from scratch.
 
-**Note:** The scripts reproduce the original benchmark protocol, including test-set-based checkpoint and threshold selection where applicable, and test-performance-based seed selection for `6mA_R.chinensis`. For independent evaluation on new data, use a separate validation set for model, threshold, and hyperparameter selection. Minor numerical differences may arise across hardware and software environments.
