@@ -1,4 +1,4 @@
-name: MethFinder
+name: cMeth
 channels:
   - defaults
   - conda-forge
